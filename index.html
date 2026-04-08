@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>刘禾火 · 个人简历 | 汉语国际教育 · 大三优秀学生</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #fff0f5 0%, #ffe4ed 100%);
+            font-family: 'Inter', 'Poppins', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1.5rem;
+            color: #2e2a2c;
+        }
+
+        /* 主容器 */
+        .resume-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background-color: rgba(255, 250, 252, 0.85);
+            backdrop-filter: blur(2px);
+            border-radius: 2.5rem;
+            box-shadow: 0 25px 45px rgba(245, 155, 185, 0.2), 0 8px 18px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            padding: 2rem 2rem 2.5rem;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        /* 头部区域 */
+        .hero {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .name {
+            font-size: 3.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #bc7a9a, #e097b3);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 5px rgba(255, 215, 225, 0.6);
+        }
+
+        .school-tag {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            align-items: baseline;
+            margin: 0.6rem 0;
+        }
+
+        .school {
+            background: #fcdae7;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 600;
+            color: #9f5579;
+            font-size: 1.1rem;
+            backdrop-filter: blur(4px);
+            box-shadow: inset 0 0 0 1px #fff9, 0 4px 8px #ffcfdf;
+        }
+
+        .major {
+            background: #ffffffcc;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            color: #b25d81;
+            font-size: 1rem;
+            border: 1px solid #ffc1d6;
+        }
+
+        .grade-badge {
+            background: #ffb7cf;
+            color: white;
+            font-weight: 600;
+            padding: 0.3rem 1.3rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: 0 5px 10px #f5a9c4;
+        }
+
+        .intro-quote {
+            max-width: 600px;
+            margin: 1rem auto 0;
+            font-size: 0.95rem;
+            color: #ad6888;
+            background: #fff2f7c9;
+            border-radius: 60px;
+            padding: 0.5rem 1.5rem;
+            backdrop-filter: blur(2px);
+            font-weight: 500;
+        }
+
+        /* 两栏布局 */
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        /* 左侧卡片通用样式 */
+        .section-card, .video-section {
+            background: #ffffffdd;
+            backdrop-filter: blur(2px);
+            border-radius: 2rem;
+            padding: 1.5rem 1.8rem;
+            margin-bottom: 1.8rem;
+            box-shadow: 0 12px 24px rgba(230, 130, 160, 0.1);
+            transition: 0.2s;
+            border: 1px solid #ffffffaa;
+        }
+
+        .video-section {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #b4587e;
+            border-left: 6px solid #f5a7c2;
+            padding-left: 1rem;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-title span {
+            font-size: 1.7rem;
+        }
+
+        /* 实习经历公共样式 */
+        .experience-item {
+            margin-bottom: 2rem;
+        }
+
+        .experience-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .exp-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+            border-bottom: 2px dashed #ffd2e2;
+            padding-bottom: 0.5rem;
+        }
+
+        .exp-company {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #aa5f81;
+        }
+
+        .exp-date {
+            font-size: 0.8rem;
+            background: #ffeef4;
+            padding: 0.2rem 0.9rem;
+            border-radius: 30px;
+            color: #bc6f91;
+            font-weight: 500;
+        }
+
+        .exp-position {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #e28cae;
+            margin-bottom: 0.8rem;
+        }
+
+        .exp-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .exp-list li {
+            margin-bottom: 0.75rem;
+            padding-left: 1.6rem;
+            position: relative;
+            font-size: 0.94rem;
+            line-height: 1.45;
+            color: #3e2c34;
+        }
+
+        .exp-list li::before {
+            content: "🌸";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #e694b3;
+            font-size: 0.85rem;
+        }
+
+        /* 右侧荣誉+技能区域 */
+        .right-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .honor-card, .skills-card {
+            background: #ffffffdd;
+            backdrop-filter: blur(2px);
+            border-radius: 2rem;
+            padding: 1.5rem 1.5rem;
+            box-shadow: 0 12px 24px rgba(230, 130, 160, 0.1);
+            border: 1px solid #ffffffaa;
+        }
+
+        .honor-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .honor-item {
+            background: #fff4f9;
+            padding: 0.8rem 1.2rem;
+            border-radius: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border: 1px solid #ffdae9;
+            transition: 0.2s;
+            box-shadow: 0 2px 6px #fdcfdf;
+        }
+
+        .honor-icon {
+            font-size: 1.6rem;
+        }
+
+        .honor-text {
+            font-weight: 500;
+            color: #8d496b;
+            line-height: 1.3;
+            font-size: 0.9rem;
+        }
+
+        .skill-category {
+            font-weight: 700;
+            color: #b25279;
+            margin: 1rem 0 0.6rem 0;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .skill-category:first-of-type {
+            margin-top: 0;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .skill-tag {
+            background: #ffeef4;
+            padding: 0.35rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #ac5c7e;
+            border: 1px solid #ffd1e2;
+            transition: 0.1s;
+        }
+
+        .skill-tag:hover {
+            background: #ffe2ee;
+            transform: translateY(-2px);
+        }
+
+        /* 视频区域样式 - 调大且美观 */
+        .video-container {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #faeef3;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            border: 3px solid #ffbfd5;
+            box-shadow: 0 8px 18px rgba(245, 155, 185, 0.2);
+            transition: 0.2s;
+        }
+
+        .video-container:hover {
+            transform: scale(1.01);
+            border-color: #f7a5c2;
+            box-shadow: 0 12px 25px rgba(245, 120, 160, 0.3);
+        }
+
+        .custom-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .video-note {
+            text-align: center;
+            margin-top: 12px;
+            font-size: 0.8rem;
+            color: #cf8aaa;
+            background: #fff0f6b3;
+            display: inline-block;
+            width: 100%;
+            padding: 0.3rem;
+            border-radius: 40px;
+        }
+
+        /* 响应式 */
+        @media (max-width: 900px) {
+            .two-columns {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .resume-container {
+                padding: 1.5rem;
+            }
+            .name {
+                font-size: 2.6rem;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .exp-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .section-card, .honor-card, .skills-card, .video-section {
+                padding: 1.2rem;
+            }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            color: #cf98b2;
+            border-top: 1px solid #ffdae9;
+            padding-top: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+<div class="resume-container">
+    <!-- 头部信息 -->
+    <div class="hero">
+        <div class="name">刘禾火</div>
+        <div class="school-tag">
+            <span class="school">🏫 四川外国语大学</span>
+            <span class="major">📖 汉语国际教育 · 2026届</span>
+            <span class="grade-badge">⭐ 大三优秀学生 ⭐</span>
+        </div>
+        <div class="intro-quote">
+            ✨ 热爱教育与跨文化传播，在实习与实践中不断突破 ✨
+        </div>
+    </div>
+
+    <!-- 双栏布局 -->
+    <div class="two-columns">
+        <!-- 左侧：经历部分 + 视频VCR（已移动并调大） -->
+        <div class="left-content">
+            <!-- 实习经历区块 -->
+            <div class="section-card">
+                <div class="section-title">
+                    <span>💼</span> 实习经历
+                </div>
+
+                <!-- 实习1：上海市为新跨界创新促进中心 -->
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div class="exp-company">上海市为新跨界创新促进中心</div>
+                        <div class="exp-date">2025.07 - 2025.09</div>
+                    </div>
+                    <div class="exp-position">活动策划（实习）</div>
+                    <ul class="exp-list">
+                        <li>协助策划并落地13场线上线下主题活动，其中“万仞高山，只登一步——种子计划开营仪式”单场吸引超300人次参与，活动满意度达97%。</li>
+                        <li>负责新媒体预热宣传，撰写小红书推文30余篇，累计阅读量1.2万，实习期间小红书涨粉400+。</li>
+                        <li>协调10余家合作方推进物料、场地等执行细节，与上海喜马拉雅等头部企业展开合作，助力活动成本控制在实际预算的95%以内。</li>
+                        <li>通过问卷收集反馈，收到有效数据203份；定期进行活动总结复盘报告，提出5项优化建议，获团队采纳并用于后续项目。</li>
+                    </ul>
+                </div>
+
+                <!-- 实习2：重庆市城口县妇女联合会 -->
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div class="exp-company">重庆市城口县妇女联合会</div>
+                        <div class="exp-date">2024.07 - 2024.09</div>
+                    </div>
+                    <div class="exp-position">文化宣传岗（实习）</div>
+                    <ul class="exp-list">
+                        <li><strong>活动策划：</strong>策划并统筹执行县级妇女工作专题会议、乡镇座谈会等8场活动，保障23个乡镇妇联代表高效联动。<br>
+                        【前期】电话访谈调研23个乡镇妇联代表需求，独立编制6场会议执行手册。<br>
+                        【中期】现场调度，实时处理设备调试、议程调整等突发情况6次，有效保证每场活动圆满进行。<br>
+                        【后期】效果评估，设计参会者满意度调研问卷，共下发200份，回收有效反馈187份，针对性优化后续会议流程5处。</li>
+                        <li><strong>内容创作：</strong>参与东西部协作专项工作，接待临沂市妇联考察团并全程陪同调研3个巾帼示范基地，协助起草《巾帼家政技能培训合作框架协议》，促成200名家政人才定向培养计划落地。</li>
+                        <li><strong>新媒运营：</strong>受理妇女群众来访咨询20人次，协助处理家暴维权、就业纠纷等案件4起，参与搭建“线上＋线下”普法平台“大巴山女性”，制作反家暴短视频3条，单条播放量超2000次，推动维权服务覆盖率提升35%。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 视频 VCR 板块：已移动到实习经历下方，大小与实习经历板块一致，美观协调 -->
+            <div class="video-section">
+                <div class="section-title">
+                    <span>🎬</span> 视频 VCR · 风采记录
+                </div>
+                <div class="video-container">
+                    <video class="custom-video" controls preload="metadata">
+                        <source src="file:///C:/Users/DELL/Desktop/VCR.mp4" type="video/mp4">
+                        您的浏览器不支持 video 标签，请升级浏览器或更换设备查看视频。
+                    </video>
+                </div>
+                <div class="video-note">
+                    🎞️ 个人实践 / 实习高光时刻 VCR
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧：荣誉 + 技能 -->
+        <div class="right-sidebar">
+            <!-- 荣誉奖项 -->
+            <div class="honor-card">
+                <div class="section-title" style="border-left-color: #f5a7c2; margin-bottom: 1rem;">
+                    <span>🏅</span> 荣誉奖项
+                </div>
+                <div class="honor-list">
+                    <div class="honor-item">
+                        <div class="honor-icon">🎓</div>
+                        <div class="honor-text">2024-2025学年四川外国语大学优秀学生奖学金二等奖</div>
+                    </div>
+                    <div class="honor-item">
+                        <div class="honor-icon">🌾</div>
+                        <div class="honor-text">2024年四川外国语大学暑期“三下乡”社会实践活动中被评为优秀个人</div>
+                    </div>
+                    <div class="honor-item">
+                        <div class="honor-icon">🌟</div>
+                        <div class="honor-text">2024年四川外国语大学学生精神文明建设先进个人</div>
+                    </div>
+                    <div class="honor-item">
+                        <div class="honor-icon">🤝</div>
+                        <div class="honor-text">2024年四川外国语大学志愿服务先进个人</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 个人技能 -->
+            <div class="skills-card">
+                <div class="section-title" style="border-left-color: #f5a7c2; margin-bottom: 1rem;">
+                    <span>✨</span> 个人技能
+                </div>
+                <div class="skill-category">
+                    <span>🗣️ 语言能力</span>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag">英语 CET-4</span>
+                    <span class="skill-tag">普通话二甲</span>
+                    <span class="skill-tag">基础韩语</span>
+                </div>
+                <div class="skill-category">
+                    <span>💻 计算机能力</span>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag">Photoshop</span>
+                    <span class="skill-tag">AI</span>
+                    <span class="skill-tag">Canva</span>
+                    <span class="skill-tag">秀米</span>
+                    <span class="skill-tag">剪映</span>
+                    <span class="skill-tag">PPT / Word</span>
+                    <span class="skill-tag">飞书</span>
+                    <span class="skill-tag">数据分析基础</span>
+                </div>
+                <div class="skill-category">
+                    <span>📌 其他优势</span>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag">活动策划与执行</span>
+                    <span class="skill-tag">新媒体运营</span>
+                    <span class="skill-tag">跨部门协作</span>
+                    <span class="skill-tag">复盘报告撰写</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        🌸 保持热爱，奔赴山海 · 刘禾火 | 汉语国际教育大三 · 实践与创意同行 🌸
+    </footer>
+</div>
+</body>
+</html>
